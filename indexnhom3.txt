@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhóm 3 - 12 Anh</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #eef3f8;
+            margin: 0;
+        }
+
+        header {
+            background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxF6wJ36cN8SjKzXFm3PUOnl8rMFnAkrNaeA&s') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 40px 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+            opacity: 0.95;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            padding: 30px 0;
+        }
+
+        .intro-box, .member-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .member-box h2 {
+            color: #0066cc;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .member {
+            font-size: 24px;
+            font-weight: bold;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+
+        .member:last-child {
+            border-bottom: none;
+        }
+
+        /* Ảnh thành viên */
+        .member-img {
+            width: 50px;  /* Kích thước ảnh */
+            height: 50px; /* Kích thước ảnh */
+            border-radius: 50%; /* Làm tròn ảnh */
+            margin-right: 15px; /* Khoảng cách giữa ảnh và tên */
+            object-fit: cover;  /* Đảm bảo ảnh không bị méo */
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #0066ff;
+        }
+
+        footer {
+            background: #dfe6ee;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Nhóm 3 – Lớp 12 Anh</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- Xin chào -->
+        <div class="intro-box">
+            <h2>👋 Hello!</h2>
+            <p>Chào mừng bạn đến với trang web chính thức của <b>Nhóm 3 – 12 Anh</b>. Đây là nơi tổng hợp các bài tập và sản phẩm học tập của nhóm.</p>
+        </div>
+
+        <!-- Giới thiệu thành viên -->
+        <div class="member-box">
+            <h2>👥 Thành viên nhóm</h2>
+
+            <div class="member">
+                <img src="https://your-image-link.com/tuyethanh.jpg" alt="Tuyết Hạnh" class="member-img">
+                Tuyết Hạnh
+            </div>
+
+            <div class="member">
+                <img src="https://your-image-link.com/haiyen.jpg" alt="Hải Yến" class="member-img">
+                Hải Yến
+            </div>
+
+            <div class="member">
+                <img src="https://your-image-link.com/myanh.jpg" alt="Mỹ Anh" class="member-img">
+                Mỹ Anh
+            </div>
+
+            <div class="member">
+                <img src="https://your-image-link.com/thaoyen.jpg" alt="Thảo Uyên" class="member-img">
+                Thảo Uyên
+            </div>
+
+            <div class="member">
+                <img src="https://your-image-link.com/haivy.jpg" alt="Hải Vy" class="member-img">
+                Hải Vy
+            </div>
+        </div>
+
+        <!-- Danh sách bài tập -->
+        <h2>📚 Danh sách bài tập</h2>
+
+        <div class="card">
+            <h3>Bài tập 1: (Nhập tiêu đề bài tập)</h3>
+            <p>Mô tả: (Nhập mô tả bài tập)</p>
+            <a href="#" target="_blank">Xem bài làm</a>
+        </div>
+
+        <div class="card">
+            <h3>Bài tập 2: (Nhập tiêu đề bài tập)</h3>
+            <p>Mô tả: (Nhập mô tả bài tập)</p>
+            <a href="#" target="_blank">Xem bài làm</a>
+        </div>
+
+        <!-- Bài thuyết trình -->
+        <h2>🎤 Canva</h2>
+
+        <div class="card">
+            <h3>Link Canva </h3>
+            <p> Nơi tổng hợp các bài tập luyện tập, vận dụng của nhóm </p>
+            <a href="https://www.canva.com/design/DAGz2i45OB8/UU2sHwnZwc0QJoMU2tDsMQ/edit?utm_content=DAGz2i45OB8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">Xem bài thuyết trình</a>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 - Nhóm 3 | Lớp 12 Anh
+    </footer>
+
+</body>
+</html>
